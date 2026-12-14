@@ -1,0 +1,18 @@
+# Local credentials and generated Airflow state
+.env
+.env.*
+!.env.example
+config/
+logs/
+plugins/
+.github/modernize/
+*.zip
+*.log
+*.bak
+*.pem
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.DS_Store
